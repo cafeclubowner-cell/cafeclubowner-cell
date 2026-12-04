@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 179" role="img" aria-labelledby="title description">
+  <title id="title">Public GitHub stats</title>
+  <desc id="description">Public projects: 0; Followers: 0; Stars received: 0; Forks received: 0.</desc>
+  <rect x="1" y="1" width="918" height="177" rx="18" fill="#142622" stroke="#496a5e" stroke-width="2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="27" y="32" fill="#f0b187" font-size="16" letter-spacing="1.8">THE TRAIL REPORT</text>
+    <g transform="translate(26 51)">
+      <rect width="208" height="88" rx="10" fill="#1c362f" stroke="#496a5e"/>
+      <text x="15" y="48" fill="#f9efd9" font-size="36" font-weight="bold">0</text>
+      <text x="16" y="70" fill="#b6d8a6" font-size="16">Public projects</text>
+    </g>
+    <g transform="translate(246 51)">
+      <rect width="208" height="88" rx="10" fill="#1c362f" stroke="#496a5e"/>
+      <text x="15" y="48" fill="#f9efd9" font-size="36" font-weight="bold">0</text>
+      <text x="16" y="70" fill="#b6d8a6" font-size="16">Followers</text>
+    </g>
+    <g transform="translate(466 51)">
+      <rect width="208" height="88" rx="10" fill="#1c362f" stroke="#496a5e"/>
+      <text x="15" y="48" fill="#f9efd9" font-size="36" font-weight="bold">0</text>
+      <text x="16" y="70" fill="#b6d8a6" font-size="16">Stars received</text>
+    </g>
+    <g transform="translate(686 51)">
+      <rect width="208" height="88" rx="10" fill="#1c362f" stroke="#496a5e"/>
+      <text x="15" y="48" fill="#f9efd9" font-size="36" font-weight="bold">0</text>
+      <text x="16" y="70" fill="#b6d8a6" font-size="16">Forks received</text>
+    </g>
+    <text x="27" y="162" fill="#adc9bc" font-size="13" letter-spacing=".6">GITHUB PUBLIC DATA</text>
+    <text x="894" y="162" text-anchor="end" fill="#adc9bc" font-size="13">PUBLIC REPOSITORIES ONLY</text>
+  </g>
+</svg>

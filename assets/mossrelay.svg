@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 324" role="img" aria-labelledby="title description">
+  <title id="title">Mossrelay's snail notebook</title>
+  <desc id="description">An illustrated snail under the moon. Small shells. Slow commits.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#182e2d"/>
+      <stop offset="1" stop-color="#101c22"/>
+    </linearGradient>
+    <linearGradient id="shell" x2="0.9" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f3b980"/>
+      <stop offset="1" stop-color="#b96359"/>
+    </linearGradient>
+    <pattern id="paper" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#c1e1bd" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="918" height="322" rx="24" fill="url(#night)" stroke="#496a5e" stroke-width="2"/>
+  <rect x="2" y="2" width="916" height="320" rx="23" fill="url(#paper)"/>
+  <path d="M39 42H881 M39 282H881" stroke="#5b7c6c" opacity=".6"/>
+  <path d="M39 42v11 M881 42v11 M39 271v11 M881 271v11" stroke="#82a18a"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="58" y="77" fill="#b6d8a6" font-size="15" letter-spacing="2.2">FIELD NOTES <tspan fill="#eca980">/</tspan> NO. 01</text>
+    <text x="58" y="229" fill="#b6d8a6" font-size="23">Small shells. Slow commits.</text>
+    <text x="60" y="263" fill="#a8beb2" font-size="13" letter-spacing="1.2">@CAFECLUBOWNER-CELL</text>
+  </g>
+  <g fill="#f9efd9" font-family="Georgia, 'Times New Roman', serif" font-weight="bold">
+    <text x="55" y="142" font-size="63">mossrelay's</text>
+    <text x="55" y="199" font-size="63">snail notebook</text>
+  </g>
+
+  <g transform="translate(586 48)">
+    <circle cx="154" cy="115" r="107" fill="#142823" stroke="#496a5e"/>
+    <circle cx="154" cy="115" r="98" fill="none" stroke="#618272" stroke-dasharray="1 5"/>
+    <path d="M194 34a22 22 0 1 0 23 34 24 24 0 0 1-23-34Z" fill="#eddaad"/>
+    <path d="M112 38v16m-8-8h16 M237 96v12m-6-6h12 M67 97v10m-5-5h10 M176 75v8m-4-4h8" stroke="#d9deb3" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="144" cy="54" r="1.5" fill="#d9deb3"/>
+    <circle cx="234" cy="62" r="1.5" fill="#d9deb3"/>
+    <circle cx="76" cy="70" r="1.5" fill="#d9deb3"/>
+    <path d="M30 185c19-18 40-29 65-9 20-11 38-9 62 2 30-20 57-17 85-1 23-7 42-3 57 10" fill="none" stroke="#52795e" stroke-width="2" stroke-linecap="round"/>
+    <path d="M42 189H271 M75 201H237 M105 212H208" fill="none" stroke="#52795e" stroke-linecap="round"/>
+    <path d="M65 173c29-6 44-16 70-20 20-4 48 4 62-1 10-4 10-15 18-20 11-7 23-4 30 6 10 15 3 35-17 41-19 6-147 6-163-6Z" fill="#a8d396" stroke="#192d24" stroke-width="3" stroke-linejoin="round"/>
+    <path d="m217 133-5-21m23 20 10-22" fill="none" stroke="#a8d396" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="212" cy="111" r="4" fill="#c7eba9"/>
+    <circle cx="246" cy="109" r="4" fill="#c7eba9"/>
+    <path d="M224 155q5 5 10-1" fill="none" stroke="#39573e" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="238" cy="151" r="2.5" fill="#d87d71"/>
+    <circle cx="145" cy="127" r="47" fill="url(#shell)" stroke="#492f32" stroke-width="3"/>
+    <path d="M181 146c-5-6-3-13-5-21-3-18-19-27-34-24-12 2-23 12-22 24s12 20 23 18c9-1 15-8 14-15-1-6-7-10-13-9-4 1-7 4-6 8" fill="none" stroke="#744740" stroke-width="3" stroke-linecap="round"/>
+    <path d="M112 108a40 40 0 0 1 39-20" fill="none" stroke="#ffdcab" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+    <path d="M55 185q-7-20-25-20 4 15 25 20Zm0 0q1-22 17-29 2 19-17 29Zm209 0q5-20 24-23-4 17-24 23Zm0 0q-2-15-13-20-2 14 13 20Z" fill="#7fa785"/>
+  </g>
+  <text x="859" y="265" text-anchor="end" fill="#a8beb2" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5">THE MOSS LOG</text>
+</svg>
